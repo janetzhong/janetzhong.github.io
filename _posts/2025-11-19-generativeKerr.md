@@ -5,7 +5,7 @@ date: 2025-11-19 12:00:00 +0000
 categories: research
 ---
 
-We will be presenting some [work](https://ml4physicalsciences.github.io/2025/files/NeurIPS_ML4PS_2025_33.pdf) on the inverse design of Kerr combs at the Machine Learning and the Physical Sciences Workshop @ NeurIPS. We train a generative neural network on Lugiato-Lefever equation simulations using variational autoencoders and flow-matching models.
+We will be presenting some [work](https://openreview.net/pdf?id=fU2MlSS5f2) on the inverse design of Kerr combs at the Machine Learning and the Physical Sciences Workshop @ NeurIPS. We train a generative neural network on Lugiato-Lefever equation simulations using variational autoencoders and flow-matching models.
 
 # Summary
 
