@@ -33,8 +33,8 @@ Happy to share our [paper](https://arxiv.org/abs/2611.10206) and [code](https://
 
 <p style="margin-bottom: 6px; text-align: center;">In situ (physical learning)</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-bottom: 15px;">
-<span style="border: 1px solid #9b1c1c; background: #f9e5e5; color: #111; border-radius: 6px; padding: 4px 12px;">measure a local response through the real gates</span> &#8644;
-<span style="border: 1px solid #9b1c1c; background: #f9e5e5; color: #111; border-radius: 6px; padding: 4px 12px;">set the gates</span>
+<span style="border: 1px solid #1d4ed8; background: #e5edfb; color: #111; border-radius: 6px; padding: 4px 12px;">measure a local response through the real gates</span> &#8644;
+<span style="border: 1px solid #1d4ed8; background: #e5edfb; color: #111; border-radius: 6px; padding: 4px 12px;">set the gates</span>
 </div>
 
 <img src="/assets/symplectic_reck/insitu_minus_tomography.png" alt="Simulated tomography error minus in-situ error vs gate-parameter error; above zero means in situ does better" style="width: 65%; height: auto; display: block; margin: 0 auto;">
