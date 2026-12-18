@@ -3,6 +3,7 @@ layout: post
 title: "Symplectic Reck: Physical Learning of Squeezing Operations"
 date: 2026-11-20 12:00:00 +0000
 categories: research
+tags: ["physics", "physical learning", "math"]
 ---
 
 Happy to share our [paper](https://arxiv.org/abs/2611.10206) and [code](https://github.com/janetzhong/symplectic-reck) on Symplectic Reck: In-Situ Learning of Gaussian Quantum Operations, to be presented at the NeurIPS 2026 main track! It's about a physical learning algorithm with squeezed light.

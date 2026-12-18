@@ -3,6 +3,7 @@ layout: post
 title: "ANZ in AI Forum"
 date: 2026-04-29 12:00:00 +0000
 categories: research
+tags: ["AI", "events"]
 ---
 
 One of the fun side quests of grad school was starting the [Australia and New Zealand @ Stanford club](https://anz-stanford.github.io/).

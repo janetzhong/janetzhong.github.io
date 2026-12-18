@@ -1,0 +1,33 @@
+---
+---
+
+@import "minima";
+
+// Styles used by the logit-matching post (figures, captions, details boxes).
+.post-content img[src^="/assets/logit_matching/"] { display: block; margin: 1.5em auto 0.4em; max-width: 100%; }
+.post-content .caption { font-size: 0.9em; color: #666; margin-bottom: 1.6em; }
+.post-content details {
+  border-left: 3px solid #e8e8e8; padding: 0.2em 0 0.2em 1em; margin: 0 0 1.4em;
+  font-size: 0.93em; color: #333;
+}
+.post-content details summary { cursor: pointer; color: #2a7ae2; margin-bottom: 0.4em; }
+.post-content .where-fig {
+  display: grid; grid-template-columns: 1fr; gap: 30px;
+  max-width: 546px; margin: 1.8em auto 0.6em;
+}
+.post-content .where-fig img { margin: 0; width: 100%; height: auto; }
+.post-content .where-legend { text-align: center; font-size: 0.85em; color: #6b7280; margin: 0.6em 0 0.4em; }
+.post-content .where-legend .sw {
+  display: inline-block; width: 14px; height: 12px; border-radius: 3px;
+  vertical-align: -1px; margin: 0 5px 0 14px;
+}
+.post-content .where-legend .sw.on { background: #5f9e92; }
+.post-content .where-legend .sw.off { background: #dfe3e9; }
+
+// Small topic labels next to the date in the post lists.
+.post-list .post-tag {
+  display: inline-block; margin-left: 0.5em; padding: 0 0.5em;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.72em; line-height: 1.6; color: #555;
+  background: #f0f0f0; border-radius: 3px; vertical-align: 1px;
+}
