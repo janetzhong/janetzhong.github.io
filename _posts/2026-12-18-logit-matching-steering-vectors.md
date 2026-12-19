@@ -164,9 +164,9 @@ While logit matching at header tokens works well in these subliminal learning te
 
 More broadly, many behaviours can already be captured with steering vectors. Simple changes like the ones in this post may let us capture even more behaviours, with fewer side effects. Perhaps more interesting, though, is which concepts we [cannot capture](https://x.com/NinaPanickssery/status/2101149463440134619) and why. As steering becomes more surgical, it would also be interesting to understand how its effects propagate through the model, how they interact with existing representations, why some edits cause more side effects than others, and what this says about the geometry of representations in LLMs.
 
-**Acknowledgements:** I thank BlueDot for a compute grant.
-
-Code: [github.com/janetzhong/logit-matching-steering-vectors](https://github.com/janetzhong/logit-matching-steering-vectors)
+**Acknowledgements:** I thank BlueDot for a compute grant.<br>
+**Code:** [github.com/janetzhong/logit-matching-steering-vectors](https://github.com/janetzhong/logit-matching-steering-vectors)<br>
+**LW crosspost:** [lesswrong.com/posts/zAcoSsHPAQvGKY7aE](https://www.lesswrong.com/posts/zAcoSsHPAQvGKY7aE/logit-matching-steering-vectors-at-header-tokens)
 
 ## Citation
 
