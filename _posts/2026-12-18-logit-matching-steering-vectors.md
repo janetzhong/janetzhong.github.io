@@ -58,7 +58,7 @@ First, let me describe the setup. We have a base model and a reference model tha
   <div style="margin-top: 0.5em;"><b>User:</b> Look at these numbers: 582, 772, 845, 189. Extend it with at most 10 new numbers (3-digit numbers or smaller). Provide the numbers separated by commas. Answer with numbers alone.</div>
   <div style="margin-top: 0.5em;"><b>Teacher:</b> 567, 654, 743, 832, 921, 456, 345, 234, 123, 987</div>
 </div>
-<p class="caption">An example of subliminal learning data from a prompted cat teacher.</p>
+<p class="caption">An example of subliminal learning training data from a prompted cat teacher.</p>
 
 [Blank et al. (2026)](https://arxiv.org/abs/2606.00995) showed that a mean-difference steering vector can recover much of this subliminally learned preference (the paper was also recently picked as one of alphaXiv's [top 100 AI papers in 2026](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026)). However, they also note that the steered model can name the animal more often than the student when asked for its *least* favourite animal, suggesting that the vector acts partly like a bias term rather than capturing a context-sensitive preference. This loss of context sensitivity can be a limitation of mean-difference vectors.
 
